@@ -1,0 +1,20 @@
+{
+  "total_shots": 4096,
+  "raw_feasibility_pct": 0.0,
+  "raw_best_cost": null,
+  "raw_best_tour": null,
+  "raw_approximation_ratio": null,
+  "repaired_best_cost": 1696.0,
+  "repaired_best_tour": [
+    3,
+    2,
+    1,
+    0,
+    5,
+    4,
+    6,
+    7
+  ],
+  "repaired_approximation_ratio": 1.0,
+  "effective_feasibility_pct": 0.9521484375
+}

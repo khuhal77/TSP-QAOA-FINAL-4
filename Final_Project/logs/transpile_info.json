@@ -1,0 +1,21 @@
+{
+  "original_depth": 379,
+  "transpiled_depth": 4327,
+  "original_gates": {
+    "cx": 1792,
+    "rz": 960,
+    "h": 64,
+    "rx": 64,
+    "measure": 64,
+    "barrier": 1
+  },
+  "transpiled_gates": {
+    "sx": 13456,
+    "cz": 7023,
+    "rz": 4151,
+    "x": 102,
+    "measure": 64,
+    "barrier": 1
+  },
+  "n_qubits": 156
+}

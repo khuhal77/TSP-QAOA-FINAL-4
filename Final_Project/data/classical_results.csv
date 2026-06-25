@@ -1,0 +1,4 @@
+method,tour,cost_km,approximation_ratio,time_ms
+brute_force,BPL → IND → UJN → GWL → REW → SAT → JBP → SAG → BPL,1696.0,1.0000,86.358
+nearest_neighbour,BPL → SAG → JBP → SAT → REW → GWL → UJN → IND → BPL,1696.0,1.0000,0.087
+nn_two_opt,BPL → SAG → JBP → SAT → REW → GWL → UJN → IND → BPL,1696.0,1.0000,0.500

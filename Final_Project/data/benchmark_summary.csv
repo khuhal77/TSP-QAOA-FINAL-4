@@ -1,0 +1,5 @@
+method,backend,p,cost_km,approximation_ratio,raw_feasibility_pct,effective_feasibility_pct,time_ms,notes
+brute_force,classical,-,1696.0,1.0000,100,100,86.358,
+nearest_neighbour,classical,-,1696.0,1.0000,100,100,0.087,
+nn_two_opt,classical,-,1696.0,1.0000,100,100,0.500,
+QAOA_hardware_p1,ibm_fez,1,1696.0,1.0000,0.00,0.95,-,PRIMARY result (bitstring-repaired)
